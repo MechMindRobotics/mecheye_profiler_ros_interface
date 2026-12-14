@@ -95,7 +95,7 @@ MechMindProfiler::MechMindProfiler()
         nh.advertise<sensor_msgs::PointCloud2>("/mechmind_profiler/textured_point_cloud", 1);
 
     if (!findAndConnect(profiler))
-        throw mmind::eye::ErrorStatus{mmind::eye::ErrorStatus::MMIND_STATUS_INVALID_DEVICE,
+        throw mmind::eye::ErrorStatus{mmind::eye::MMIND_STATUS_INVALID_DEVICE,
                                       "Profiler not found."};
 
     // Uncomment the following lines and comment the above if function to connect to a specific
